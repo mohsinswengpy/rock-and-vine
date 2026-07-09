@@ -1,2 +1,1 @@
-# rock-and-vine
-Rock and Vine is an end-to-end data science project developed to optimize agricultural productivity through predictive analytics. This project bridges the gap between raw field data and intelligent decision-making, allowing producers to forecast outcomes and mitigate risks with precision.
+Rock and Mine is an end-to-end data science project developed to optimize mining operational efficiency through predictive analytics. This project bridges the gap between raw geological/operational data and intelligent decision-making, allowing stakeholders to forecast extraction outcomes and mitigate risks with precision.
